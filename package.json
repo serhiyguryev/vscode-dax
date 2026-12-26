@@ -1,0 +1,113 @@
+{
+  "name": "vscode-dax",
+  "displayName": "DAX",
+  "description": "Data Analysis Expressions (DAX) Support for Visual Studio Code",
+  "version": "1.1.2",
+  "publisher": "serhiyguryev",
+  "author": {
+    "name": "Serhiy Guryev"
+  },
+  "icon": "./images/icon.png",
+  "license": "GPLv3",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/serhiyguryev/vscode-dax"
+  },
+  "bugs": {
+    "url": "https://github.com/serhiyguryev/vscode-dax/issues"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "keywords": [
+    "dax",
+    "data analysis expressions",
+    "power bi",
+    "powerbi",
+    "powerbi-desktop",
+    "markdown",
+    "snippet"
+  ],
+  "main": "./out/extension.js",
+  "files": [
+    "language-configuration.json",
+    "out/**",
+    "data/**",
+    "images/**",
+    "syntaxes/**",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p .",
+    "watch": "tsc -watch -p .",
+    "test": "node ./test/run-tests.js",
+    "build:grammar": "node ./scripts/build-grammar.js",
+    "update-dax-lists": "node ./scripts/update-dax-lists.js",
+    "update-dax-function-signatures": "node ./scripts/update-dax-function-signatures.js",
+    "update-data": "npm run update-dax-lists && npm run update-dax-function-signatures && npm run build:grammar",
+    "package": "node ./scripts/package.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "@types/vscode": "^1.80.0",
+    "@vscode/vsce": "^4.1.1",
+    "typescript": "^5.5.4"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "dax",
+        "aliases": [
+          "DAX",
+          "dax"
+        ],
+        "extensions": [
+          ".dax"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "dax",
+        "scopeName": "source.dax",
+        "path": "./syntaxes/dax.tmLanguage.json",
+        "injectTo": [
+          "text.html.markdown"
+        ]
+      }
+    ],
+    "configuration": {
+      "type": "object",
+      "title": "DAX for Power BI",
+      "properties": {
+        "dax.regionalArgumentSeparator": {
+          "type": "string",
+          "enum": [
+            "comma",
+            "semicolon"
+          ],
+          "default": "comma",
+          "scope": "language-overridable",
+          "description": "Regional argument separator for DAX functions. US style uses commas, European style uses semicolons."
+        },
+        "dax.formatting.functionCallStyle": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "compact",
+            "expand"
+          ],
+          "default": "auto",
+          "description": "Controls how function calls are formatted: 'auto' uses DAX-specific heuristics, 'compact' prefers inline formatting for short/simple calls, and 'expand' prefers multiline formatting for multi-argument or complex calls."
+        }
+      }
+    }
+  }
+}
