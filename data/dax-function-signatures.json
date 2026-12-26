@@ -1,0 +1,3605 @@
+{
+  "ABS": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the absolute value of a number."
+  },
+  "ACCRINT": {
+    "params": [
+      "Issue",
+      "First_interest",
+      "Settlement",
+      "Rate",
+      "Par",
+      "Frequency",
+      "Basis",
+      "Calc_method"
+    ],
+    "description": "Returns the accrued interest for a security that pays periodic interest."
+  },
+  "ACCRINTM": {
+    "params": [
+      "Issue",
+      "Maturity",
+      "Rate",
+      "Par",
+      "Basis"
+    ],
+    "description": "Returns the accrued interest for a security that pays interest at maturity."
+  },
+  "ACOS": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the arccosine, or inverse cosine, of a number. The arccosine is the angle whose cosine is number. The returned angle is given in radians in the range 0 (zero) to pi."
+  },
+  "ACOSH": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the inverse hyperbolic cosine of a number. The number must be greater than or equal to 1. The inverse hyperbolic cosine is the value whose hyperbolic cosine is number, so ACOSH( COSH"
+  },
+  "ACOT": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the principal value of the arccotangent, or inverse cotangent, of a number."
+  },
+  "ACOTH": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the inverse hyperbolic cotangent of a number."
+  },
+  "ADDCOLUMNS": {
+    "params": [
+      "Table",
+      "Name",
+      "Expression"
+    ],
+    "variadic": true,
+    "description": "Returns a table with new columns specified by the DAX expressions."
+  },
+  "ADDMISSINGITEMS": {
+    "params": [
+      "ShowAll_ColumnName",
+      "Table",
+      "GroupBy_ColumnName",
+      "FilterTable"
+    ],
+    "variadic": true,
+    "description": "Add the rows with empty measure values back."
+  },
+  "ALL": {
+    "params": [
+      "TableNameOrColumnName",
+      "ColumnName"
+    ],
+    "variadic": true,
+    "description": "Returns all the rows in a table, or all the values in a column, ignoring any filters that might have been applied."
+  },
+  "ALLCROSSFILTERED": {
+    "params": [
+      "TableName"
+    ],
+    "description": "Clear all filters which are applied to the specified table."
+  },
+  "ALLEXCEPT": {
+    "params": [
+      "TableName",
+      "ColumnName"
+    ],
+    "variadic": true,
+    "description": "Returns all the rows in a table except for those rows that are affected by the specified column filters."
+  },
+  "ALLNOBLANKROW": {
+    "params": [
+      "TableNameOrColumnName",
+      "ColumnName"
+    ],
+    "variadic": true,
+    "description": "Returns all the rows except blank row in a table, or all the values in a column, ignoring any filters that might have been applied."
+  },
+  "ALLSELECTED": {
+    "params": [
+      "TableNameOrColumnName",
+      "ColumnName"
+    ],
+    "variadic": true,
+    "description": "Returns all the rows in a table, or all the values in a column, ignoring any filters that might have been applied inside the query, but keeping filters that come from outside."
+  },
+  "ALLSELECTEDAPPLY": {
+    "params": [
+      "TableExpression"
+    ],
+    "description": "Modifies how filters are applied while evaluating a GROUPCROSSAPPLY"
+  },
+  "ALLSELECTEDREMOVE": {
+    "params": [
+      "TableExpression",
+      "Column"
+    ],
+    "variadic": true,
+    "description": "Modifies how filters are applied while evaluating a GROUPCROSSAPPLY"
+  },
+  "ALWAYSAPPLY": {
+    "params": [
+      "TableExpression"
+    ],
+    "description": "Modifies how filters are applied while evaluating a GROUPCROSSAPPLY"
+  },
+  "AMORDEGRC": {
+    "params": [
+      "Cost",
+      "Date_purchased",
+      "First_period",
+      "Salvage",
+      "Period",
+      "Rate",
+      "Basis"
+    ],
+    "description": "Returns the depreciation for each accounting period. This function is provided for the French accounting system. If an asset is purchased in the middle of the accounting period, the prorated depreciation is taken into account. The function is similar to AMORLINC"
+  },
+  "AMORLINC": {
+    "params": [
+      "Cost",
+      "Date_purchased",
+      "First_period",
+      "Salvage",
+      "Period",
+      "Rate",
+      "Basis"
+    ],
+    "description": "Returns the depreciation for each accounting period. This function is provided for the French accounting system. If an asset is purchased in the middle of the accounting period, the prorated depreciation is taken into account."
+  },
+  "AND": {
+    "params": [
+      "Logical1",
+      "Logical2"
+    ],
+    "description": "Checks whether all arguments are TRUE, and returns TRUE if all arguments are TRUE."
+  },
+  "APPROXIMATEDISTINCTCOUNT": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns an estimated count of the unique values in a column. This function invokes a corresponding aggregation operation in the data source, optimized for query performance but with slightly reduced accuracy. You can use APPROXIMATEDISTINCTCOUNT with the following data sources: Azure SQL, Azure SQL Data Warehouse, BigQuery, Databricks, and Snowflake. Note that this function requires DirectQuery mode. Import mode and dual storage mode are not supported."
+  },
+  "ASIN": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the arcsine, or inverse sine, of a number. The arcsine is the angle whose sine is number. The returned angle is given in radians in the range -pi/2 to pi/2."
+  },
+  "ASINH": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the inverse hyperbolic sine of a number. The inverse hyperbolic sine is the value whose hyperbolic sine is number, so ASINH( SINH"
+  },
+  "ATAN": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the arctangent, or inverse tangent, of a number. The arctangent is the angle whose tangent is number. The returned angle is given in radians in the range -pi/2 to pi/2."
+  },
+  "ATANH": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the inverse hyperbolic tangent of a number. Number must be between -1 and 1 (excluding -1 and 1). The inverse hyperbolic tangent is the value whose hyperbolic tangent is number, so ATANH( TANH"
+  },
+  "AVERAGE": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns the average (arithmetic mean) of all the numbers in a column."
+  },
+  "AVERAGEA": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns the average (arithmetic mean) of the values in a column. Handles text and non-numeric values."
+  },
+  "AVERAGEX": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Calculates the average (arithmetic mean) of a set of expressions evaluated over a table."
+  },
+  "BETA.DIST": {
+    "params": [
+      "X",
+      "Alpha",
+      "Beta",
+      "Cumulative",
+      "A",
+      "B"
+    ],
+    "description": "Returns the beta distribution. The beta distribution is commonly used to study variation in the percentage of something across samples, such as the fraction of the day people spend watching television."
+  },
+  "BETA.INV": {
+    "params": [
+      "Probability",
+      "Alpha",
+      "Beta",
+      "A",
+      "B"
+    ],
+    "description": "Returns the inverse of the beta cumulative probability density function ( BETA.DIST"
+  },
+  "BITAND": {
+    "params": [
+      "Number1",
+      "Number2"
+    ],
+    "description": "Returns a bitwise ‘ AND"
+  },
+  "BITLSHIFT": {
+    "params": [
+      "Number",
+      "ShiftAmount"
+    ],
+    "description": "Returns a number shifted left by the specified number of bits."
+  },
+  "BITOR": {
+    "params": [
+      "Number1",
+      "Number2"
+    ],
+    "description": "Returns a bitwise ‘ OR"
+  },
+  "BITRSHIFT": {
+    "params": [
+      "Number",
+      "ShiftAmount"
+    ],
+    "description": "Returns a number shifted right by the specified number of bits."
+  },
+  "BITXOR": {
+    "params": [
+      "Number1",
+      "Number2"
+    ],
+    "description": "Returns a bitwise ‘XOR’ of two numbers."
+  },
+  "BLANK": {
+    "params": [],
+    "description": "Returns a blank."
+  },
+  "CALCULATE": {
+    "params": [
+      "Expression",
+      "Filter"
+    ],
+    "variadic": true,
+    "description": "Evaluates an expression in a context modified by filters."
+  },
+  "CALCULATETABLE": {
+    "params": [
+      "Table",
+      "Filter"
+    ],
+    "variadic": true,
+    "description": "Evaluates a table expression in a context modified by filters."
+  },
+  "CALENDAR": {
+    "params": [
+      "StartDate",
+      "EndDate"
+    ],
+    "description": "Returns a table with one column of all dates between StartDate and EndDate."
+  },
+  "CALENDARAUTO": {
+    "params": [
+      "FiscalYearEndMonth"
+    ],
+    "description": "Returns a table with one column of dates calculated from the model automatically."
+  },
+  "CEILING": {
+    "params": [
+      "Number",
+      "Significance"
+    ],
+    "description": "Rounds a number up, to the nearest integer or to the nearest unit of significance."
+  },
+  "CHISQ.DIST": {
+    "params": [
+      "X",
+      "Deg_freedom",
+      "Cumulative"
+    ],
+    "description": "Returns the chi-squared distribution. The chi-squared distribution is commonly used to study variation in the percentage of something across samples, such as the fraction of the day people spend watching television."
+  },
+  "CHISQ.DIST.RT": {
+    "params": [
+      "X",
+      "Deg_freedom"
+    ],
+    "description": "Returns the right-tailed probability of the chi-squared distribution. The chi-squared distribution is associated with a chi-squared test. Use the chi-squared test to compare observed and expected values. For example, a genetic experiment might hypothesize that the next generation of plants will exhibit a certain set of colors. By comparing the observed results with the expected ones, you can decide whether your original hypothesis is valid."
+  },
+  "CHISQ.INV": {
+    "params": [
+      "Probability",
+      "Deg_freedom"
+    ],
+    "description": "Returns the inverse of the left-tailed probability of the chi-squared distribution. The chi-squared distribution is commonly used to study variation in the percentage of something across samples, such as the fraction of the day people spend watching television."
+  },
+  "CHISQ.INV.RT": {
+    "params": [
+      "Probability",
+      "Deg_freedom"
+    ],
+    "description": "Returns the inverse of the right-tailed probability of the chi-squared distribution. If probability = CHISQ.DIST.RT"
+  },
+  "CLOSINGBALANCEMONTH": {
+    "params": [
+      "Expression",
+      "Dates",
+      "Filter"
+    ],
+    "description": "Evaluates the specified expression for the date corresponding to the end of the current month after applying specified filters."
+  },
+  "CLOSINGBALANCEQUARTER": {
+    "params": [
+      "Expression",
+      "Dates",
+      "Filter"
+    ],
+    "description": "Evaluates the specified expression for the date corresponding to the end of the current quarter after applying specified filters."
+  },
+  "CLOSINGBALANCEWEEK": {
+    "params": [
+      "Expression",
+      "Calendar",
+      "Filter"
+    ],
+    "description": "Evaluates the specified expression for the date corresponding to the end of the current week after applying specified filters."
+  },
+  "CLOSINGBALANCEYEAR": {
+    "params": [
+      "Expression",
+      "Dates",
+      "Filter",
+      "YearEndDate"
+    ],
+    "description": "Evaluates the specified expression for the date corresponding to the end of the current year after applying specified filters."
+  },
+  "COALESCE": {
+    "params": [
+      "Value1",
+      "Value2",
+      "ValueN"
+    ],
+    "variadic": true,
+    "description": "Returns the first argument that does not evaluate to a blank value. If all arguments evaluate to blank values, BLANK"
+  },
+  "COLLAPSE": {
+    "params": [
+      "Expression",
+      "Axis",
+      "Column",
+      "N"
+    ],
+    "variadic": true,
+    "description": "Retrieves a context with removed detail levels compared to the current context. With an expression, returns its value in the new context, allowing navigation up hierarchies and calculation at a coarser level of detail."
+  },
+  "COLLAPSEALL": {
+    "params": [
+      "Expression",
+      "Axis"
+    ],
+    "description": "Retrieves a context with removed detail levels along an axis. With an expression, returns its value in the new context, enabling navigation to the highest level on the axis and is the inverse of EXPANDALL"
+  },
+  "COLUMNSTATISTICS": {
+    "params": [],
+    "description": "Provides statistics regarding every column in every table in the model."
+  },
+  "COMBIN": {
+    "params": [
+      "Number",
+      "Number_chosen"
+    ],
+    "description": "Returns the number of combinations for a given number of items. Use COMBIN to determine the total possible number of groups for a given number of items."
+  },
+  "COMBINA": {
+    "params": [
+      "Number",
+      "Number_chosen"
+    ],
+    "description": "Returns the number of combinations (with repetitions) for a given number of items."
+  },
+  "COMBINEVALUES": {
+    "params": [
+      "Delimiter",
+      "Expression1",
+      "Expression2"
+    ],
+    "variadic": true,
+    "description": "Combines the given set of operands using a specified delimiter."
+  },
+  "CONCATENATE": {
+    "params": [
+      "Text1",
+      "Text2"
+    ],
+    "description": "Joins two text strings into one text string."
+  },
+  "CONCATENATEX": {
+    "params": [
+      "Table",
+      "Expression",
+      "Delimiter",
+      "OrderBy_Expression",
+      "Order"
+    ],
+    "variadic": true,
+    "description": "Evaluates expression for each row on the table, then return the concatenation of those values in a single string result, seperated by the specified delimiter."
+  },
+  "CONFIDENCE.NORM": {
+    "params": [
+      "Alpha",
+      "Standard_dev",
+      "Size"
+    ],
+    "description": "Returns the confidence interval for a population mean, using a normal distribution."
+  },
+  "CONFIDENCE.T": {
+    "params": [
+      "Alpha",
+      "Standard_dev",
+      "Size"
+    ],
+    "description": "Returns the confidence interval for a population mean, using a Student’s t distribution."
+  },
+  "CONTAINS": {
+    "params": [
+      "Table",
+      "ColumnName",
+      "Value"
+    ],
+    "variadic": true,
+    "description": "Returns TRUE if there exists at least one row where all columns have specified values."
+  },
+  "CONTAINSROW": {
+    "params": [
+      "Table",
+      "Value"
+    ],
+    "variadic": true,
+    "description": "Returns TRUE if there exists at least one row where all columns have specified values."
+  },
+  "CONTAINSSTRING": {
+    "params": [
+      "WithinText",
+      "FindText"
+    ],
+    "description": "Returns TRUE if one text string contains another text string. CONTAINSSTRING is not case-sensitive, but it is accent-sensitive."
+  },
+  "CONTAINSSTRINGEXACT": {
+    "params": [
+      "WithinText",
+      "FindText"
+    ],
+    "description": "Returns TRUE if one text string contains another text string. CONTAINSSTRINGEXACT is case-sensitive and accent-sensitive."
+  },
+  "CONVERT": {
+    "params": [
+      "Expression",
+      "DataType"
+    ],
+    "description": "Convert an expression to the specified data type."
+  },
+  "COS": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the cosine of the given angle."
+  },
+  "COSH": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the hyperbolic cosine of a number."
+  },
+  "COT": {
+    "params": [
+      "Number"
+    ],
+    "description": "Return the cotangent of an angle specified in radians."
+  },
+  "COTH": {
+    "params": [
+      "Number"
+    ],
+    "description": "Return the hyperbolic cotangent of a hyperbolic angle."
+  },
+  "COUNT": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Counts the number of rows in the table where the specified column has a non-blank value."
+  },
+  "COUNTA": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Counts the number of values in a column."
+  },
+  "COUNTAX": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Counts the number of values which result from evaluating an expression for each row of a table."
+  },
+  "COUNTBLANK": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Counts the number of blanks in a column."
+  },
+  "COUNTROWS": {
+    "params": [
+      "Table"
+    ],
+    "description": "Counts the number of rows in a table."
+  },
+  "COUNTX": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Counts the number of values which result from evaluating an expression for each row of a table."
+  },
+  "COUPDAYBS": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the number of days from the beginning of a coupon period until its settlement date."
+  },
+  "COUPDAYS": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the number of days in the coupon period that contains the settlement date."
+  },
+  "COUPDAYSNC": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the number of days from the settlement date to the next coupon date."
+  },
+  "COUPNCD": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the next coupon date after the settlement date."
+  },
+  "COUPNUM": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the number of coupons payable between the settlement date and maturity date, rounded up to the nearest whole coupon."
+  },
+  "COUPPCD": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the previous coupon date before the settlement date."
+  },
+  "CROSSFILTER": {
+    "params": [
+      "LeftColumnName",
+      "RightColumnName",
+      "CrossFilterType"
+    ],
+    "description": "Specifies cross filtering direction to be used in the evaluation of a DAX expression. The relationship is defined by naming, as arguments, the two columns that serve as endpoints."
+  },
+  "CROSSJOIN": {
+    "params": [
+      "Table"
+    ],
+    "variadic": true,
+    "description": "Returns a table that is a crossjoin of the specified tables."
+  },
+  "CUMIPMT": {
+    "params": [
+      "Rate",
+      "Nper",
+      "Pv",
+      "Start_period",
+      "End_period",
+      "Type"
+    ],
+    "description": "Returns the cumulative interest paid on a loan between start_period and end_period."
+  },
+  "CUMPRINC": {
+    "params": [
+      "Rate",
+      "Nper",
+      "Pv",
+      "Start_period",
+      "End_period",
+      "Type"
+    ],
+    "description": "Returns the cumulative principal paid on a loan between start_period and end_period."
+  },
+  "CURRENCY": {
+    "params": [
+      "Value"
+    ],
+    "description": "Returns the value as a currency data type."
+  },
+  "CURRENTGROUP": {
+    "params": [],
+    "description": "Access to the (sub)table representing current group in GroupBy function. Can be used only inside GroupBy function."
+  },
+  "CUSTOMDATA": {
+    "params": [],
+    "description": "Returns the value of the CustomData connection string property if defined; otherwise, BLANK"
+  },
+  "DATATABLE": {
+    "params": [
+      "Name",
+      "DataType",
+      "Data"
+    ],
+    "variadic": true,
+    "description": "Returns a table with data defined inline."
+  },
+  "DATE": {
+    "params": [
+      "Year",
+      "Month",
+      "Day"
+    ],
+    "description": "Returns the specified date in datetime format."
+  },
+  "DATEADD": {
+    "params": [
+      "Dates",
+      "NumberOfIntervals",
+      "Interval",
+      "Extension",
+      "Truncation"
+    ],
+    "description": "Moves the given set of dates by a specified interval."
+  },
+  "DATEDIFF": {
+    "params": [
+      "Date1",
+      "Date2",
+      "Interval"
+    ],
+    "description": "Returns the number of units (unit specified in Interval) between the input two dates."
+  },
+  "DATESBETWEEN": {
+    "params": [
+      "Dates",
+      "StartDate",
+      "EndDate"
+    ],
+    "description": "Returns the dates between two given dates."
+  },
+  "DATESINPERIOD": {
+    "params": [
+      "Dates",
+      "StartDate",
+      "NumberOfIntervals",
+      "Interval",
+      "EndBehavior"
+    ],
+    "description": "Returns the dates from the given period."
+  },
+  "DATESMTD": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns a set of dates in the month up to the last date visible in the filter context."
+  },
+  "DATESQTD": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns a set of dates in the quarter up to the last date visible in the filter context."
+  },
+  "DATESWTD": {
+    "params": [
+      "Calendar"
+    ],
+    "description": "Returns a set of dates in the week up to current date."
+  },
+  "DATESYTD": {
+    "params": [
+      "Dates",
+      "YearEndDate"
+    ],
+    "description": "Returns a set of dates in the year up to the last date visible in the filter context."
+  },
+  "DATEVALUE": {
+    "params": [
+      "DateText"
+    ],
+    "description": "Converts a date in the form of text to a date in datetime format."
+  },
+  "DAY": {
+    "params": [
+      "Date"
+    ],
+    "description": "Returns a number from 1 to 31 representing the day of the month."
+  },
+  "DB": {
+    "params": [
+      "Cost",
+      "Salvage",
+      "Life",
+      "Period",
+      "Month"
+    ],
+    "description": "Returns the depreciation of an asset for a specified period using the fixed-declining balance method."
+  },
+  "DDB": {
+    "params": [
+      "Cost",
+      "Salvage",
+      "Life",
+      "Period",
+      "Factor"
+    ],
+    "description": "Returns the depreciation of an asset for a specified period using the double-declining balance method or some other method you specify."
+  },
+  "DEGREES": {
+    "params": [
+      "Number"
+    ],
+    "description": "Converts radians into degrees."
+  },
+  "DETAILROWS": {
+    "params": [
+      "Measure"
+    ],
+    "description": "Returns the table data corresponding to the DetailRows expression defined on the specified Measure. If a DetailRows expression is not defined then the entire table to which the Measure belongs is returned."
+  },
+  "DISC": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Pr",
+      "Redemption",
+      "Basis"
+    ],
+    "description": "Returns the discount rate for a security."
+  },
+  "DISTINCT": {
+    "params": [
+      "ColumnNameOrTableExpr"
+    ],
+    "description": "Returns a one column table that contains the distinct (unique) values in a column, for a column argument. Or multiple columns with distinct (unique) combination of values, for a table expression argument."
+  },
+  "DISTINCTCOUNT": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Counts the number of distinct values in a column."
+  },
+  "DISTINCTCOUNTNOBLANK": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Counts the number of distinct values in a column."
+  },
+  "DIVIDE": {
+    "params": [
+      "Numerator",
+      "Denominator",
+      "AlternateResult"
+    ],
+    "description": "Safe Divide function with ability to handle divide by zero case."
+  },
+  "DOLLARDE": {
+    "params": [
+      "Fractional_dollar",
+      "Fraction"
+    ],
+    "description": "Converts a dollar price expressed as an integer part and a fraction part, such as 1.02, into a dollar price expressed as a decimal number. Fractional dollar numbers are sometimes used for securities prices."
+  },
+  "DOLLARFR": {
+    "params": [
+      "Decimal_dollar",
+      "Fraction"
+    ],
+    "description": "Converts a dollar price expressed as a decimal number into a dollar price expressed as an integer part and a fraction part, such as 1.02. Fractional dollar numbers are sometimes used for securities prices."
+  },
+  "DURATION": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Coupon",
+      "Yld",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the Macauley duration for an assumed par value of $100. Duration is defined as the weighted average of the present value of cash flows, and is used as a measure of a bond price’s response to changes in yield."
+  },
+  "EARLIER": {
+    "params": [
+      "ColumnName",
+      "Number"
+    ],
+    "description": "Returns the value in the column prior to the specified number of table scans (default is 1)."
+  },
+  "EARLIEST": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns the value in the column for the very first point at which there was a row context."
+  },
+  "EDATE": {
+    "params": [
+      "StartDate",
+      "Months"
+    ],
+    "description": "Returns the date that is the indicated number of months before or after the start date."
+  },
+  "EFFECT": {
+    "params": [
+      "Nominal_rate",
+      "Npery"
+    ],
+    "description": "Returns the effective annual interest rate, given the nominal annual interest rate and the number of compounding periods per year."
+  },
+  "ENDOFMONTH": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns the end of month."
+  },
+  "ENDOFQUARTER": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns the end of quarter."
+  },
+  "ENDOFWEEK": {
+    "params": [
+      "Calendar"
+    ],
+    "description": "Returns the end of week."
+  },
+  "ENDOFYEAR": {
+    "params": [
+      "Dates",
+      "YearEndDate"
+    ],
+    "description": "Returns the end of year."
+  },
+  "EOMONTH": {
+    "params": [
+      "StartDate",
+      "Months"
+    ],
+    "description": "Returns the date in datetime format of the last day of the month before or after a specified number of months."
+  },
+  "ERROR": {
+    "params": [
+      "ErrorText"
+    ],
+    "description": "Raises a user specified error."
+  },
+  "EVALUATEANDLOG": {
+    "params": [
+      "Value",
+      "Label",
+      "MaxRows"
+    ],
+    "description": "Return the value of the first argument and also log the value in DAX evaluation log."
+  },
+  "EVEN": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns number rounded up to the nearest even integer. You can use this function for processing items that come in twos. For example, a packing crate accepts rows of one or two items. The crate is full when the number of items, rounded up to the nearest two, matches the crate’s capacity."
+  },
+  "EXACT": {
+    "params": [
+      "Text1",
+      "Text2"
+    ],
+    "description": "Checks whether two text strings are exactly the same, and returns TRUE or FALSE. EXACT is case-sensitive."
+  },
+  "EXCEPT": {
+    "params": [
+      "LeftTable",
+      "RightTable"
+    ],
+    "description": "Returns the rows of left-side table which do not appear in right-side table."
+  },
+  "EXP": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns e"
+  },
+  "EXPAND": {
+    "params": [
+      "Expression",
+      "Axis",
+      "Column",
+      "N"
+    ],
+    "variadic": true,
+    "description": "Retrieves a context with added levels of detail compared to the current context. If an expression is provided, returns its value in the new context, allowing for navigation in hierarchies and calculation at a more detailed level."
+  },
+  "EXPANDALL": {
+    "params": [
+      "Expression",
+      "Axis"
+    ],
+    "description": "Retrieves a context with added detail levels along an axis compared to the current context. With an expression, returns its value in the new context, enabling navigation to the lowest level on the axis, and is the inverse of COLLAPSEALL"
+  },
+  "EXPON.DIST": {
+    "params": [
+      "X",
+      "Lambda",
+      "Cumulative"
+    ],
+    "description": "Returns the exponential distribution. Use EXPON.DIST to model the time between events, such as how long an automated bank teller takes to deliver cash. For example, you can use EXPON.DIST to determine the probability that the process takes at most 1 minute."
+  },
+  "EXTERNALMEASURE": {
+    "params": [
+      "MeasureName",
+      "DataType",
+      "Connection"
+    ],
+    "description": "Invoke a measure defined in a remote model."
+  },
+  "FACT": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the factorial of a number, equal to 1*2*3*…* Number."
+  },
+  "FALSE": {
+    "params": [],
+    "description": "Returns the logical value FALSE."
+  },
+  "FILTER": {
+    "params": [
+      "Table",
+      "FilterExpression"
+    ],
+    "description": "Returns a table that has been filtered."
+  },
+  "FILTERCLUSTER": {
+    "params": [
+      "GroupBy_ColumnName",
+      "FilterTable",
+      "Separator",
+      "TableScan"
+    ],
+    "variadic": true,
+    "description": "Returns a correlated join table over a set of groups."
+  },
+  "FILTERS": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns a table of the filter values applied directly to the specified column."
+  },
+  "FIND": {
+    "params": [
+      "FindText",
+      "WithinText",
+      "StartPosition",
+      "NotFoundValue"
+    ],
+    "description": "Returns the starting position of one text string within another text string. FIND is case-sensitive and accent-sensitive."
+  },
+  "FIRST": {
+    "params": [
+      "Column",
+      "Axis",
+      "OrderBy",
+      "Blanks",
+      "Reset"
+    ],
+    "description": "The First function retrieves a value in the Visual Calculation data grid from the first row of an axis."
+  },
+  "FIRSTDATE": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns first non blank date."
+  },
+  "FIRSTNONBLANK": {
+    "params": [
+      "ColumnName",
+      "Expression"
+    ],
+    "description": "Returns the first value in the column for which the expression has a non blank value."
+  },
+  "FIRSTNONBLANKVALUE": {
+    "params": [
+      "ColumnName",
+      "Expression"
+    ],
+    "description": "Returns the first non blank value of the expression that evaluated for the column."
+  },
+  "FIXED": {
+    "params": [
+      "Number",
+      "Decimals",
+      "NoCommas"
+    ],
+    "description": "Rounds a number to the specified number of decimals and returns the result as text with optional commas."
+  },
+  "FLOOR": {
+    "params": [
+      "Number",
+      "Significance"
+    ],
+    "description": "Rounds a number down, toward zero, to the nearest multiple of significance."
+  },
+  "FORMAT": {
+    "params": [
+      "Value",
+      "Format",
+      "LocaleName"
+    ],
+    "description": "Converts a value to text in the specified number format."
+  },
+  "FV": {
+    "params": [
+      "Rate",
+      "Nper",
+      "Pmt",
+      "Pv",
+      "Type"
+    ],
+    "description": "Calculates the future value of an investment based on a constant interest rate. You can use FV with either periodic, constant payments, or a single lump sum payment."
+  },
+  "GCD": {
+    "params": [
+      "Number1",
+      "Number2"
+    ],
+    "description": "Returns the greatest common divisor of two integers. The greatest common divisor is the largest integer that divides both number1 and number2 without a remainder."
+  },
+  "GENERATE": {
+    "params": [
+      "Table1",
+      "Table2"
+    ],
+    "description": "The second table expression will be evaluated for each row in the first table. Returns the crossjoin of the first table with these results."
+  },
+  "GENERATEALL": {
+    "params": [
+      "Table1",
+      "Table2"
+    ],
+    "description": "The second table expression will be evaluated for each row in the first table. Returns the crossjoin of the first table with these results, including rows for which the second table expression is empty."
+  },
+  "GENERATESERIES": {
+    "params": [
+      "StartValue",
+      "EndValue",
+      "IncrementValue"
+    ],
+    "description": "Returns a table with one column, populated with sequential values from start to end."
+  },
+  "GEOMEAN": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns geometric mean of given column reference."
+  },
+  "GEOMEANX": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Returns geometric mean of an expression values in a table."
+  },
+  "GROUPBY": {
+    "params": [
+      "Table",
+      "GroupBy_ColumnName",
+      "Name",
+      "Expression"
+    ],
+    "variadic": true,
+    "description": "Creates a summary the input table grouped by the specified columns."
+  },
+  "GROUPCROSSAPPLY": {
+    "params": [
+      "GroupBy_ColumnName",
+      "FilterTable",
+      "Name",
+      "Expression"
+    ],
+    "variadic": true,
+    "description": "Returns a summary table over a set of groups."
+  },
+  "HASH": {
+    "params": [
+      "Expression"
+    ],
+    "variadic": true,
+    "description": "Compute hash over a variable number of input expressions and return a value."
+  },
+  "HASONEFILTER": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns true when the specified table or column has one and only one value resulting from direct filter(s)."
+  },
+  "HASONEVALUE": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns true when there’s only one value in the specified column."
+  },
+  "HOUR": {
+    "params": [
+      "Datetime"
+    ],
+    "description": "Returns the hour as a number from 0 (12:00 A.M.) to 23 (11:00 P.M.)."
+  },
+  "IF": {
+    "params": [
+      "LogicalTest",
+      "ResultIfTrue",
+      "ResultIfFalse"
+    ],
+    "description": "Checks whether a condition is met, and returns one value if TRUE, and another value if FALSE."
+  },
+  "IF.EAGER": {
+    "params": [
+      "LogicalTest",
+      "ResultIfTrue",
+      "ResultIfFalse"
+    ],
+    "description": "Checks whether a condition is met, and returns one value if TRUE, and another value if FALSE. Uses eager execution plan."
+  },
+  "IFERROR": {
+    "params": [
+      "Value",
+      "ValueIfError"
+    ],
+    "description": "Returns value_if_error if the first expression is an error and the value of the expression itself otherwise."
+  },
+  "IGNORE": {
+    "params": [
+      "Measure_Expression"
+    ],
+    "description": "Tags a measure expression specified in the call to SUMMARIZECOLUMNS"
+  },
+  "INDEX": {
+    "params": [
+      "Position",
+      "Relation",
+      "OrderBy",
+      "Blanks",
+      "PartitionBy",
+      "MatchBy",
+      "Reset"
+    ],
+    "description": "Retrieves a row at an absolute position (specified by the position parameter) within the specified partition sorted by the specified order or on the axis specified."
+  },
+  "INFO.ALTERNATEOFDEFINITIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.ANNOTATIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all annotations in the current model with columns matching the schema rowset for annotation objects."
+  },
+  "INFO.ATTRIBUTEHIERARCHIES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_ATTRIBUTE_HIERARCHIES DMV query function."
+  },
+  "INFO.ATTRIBUTEHIERARCHYSTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.CALCDEPENDENCY": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns information about the calculation dependency for a DAX query."
+  },
+  "INFO.CALCULATIONGROUPS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.CALCULATIONITEMS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.CALENDARCOLUMNGROUPS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_CALENDAR_COLUMN_GROUPS DMV query function."
+  },
+  "INFO.CALENDARCOLUMNREFERENCES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_CALENDAR_COLUMN_REFERENCES DMV query function."
+  },
+  "INFO.CALENDARS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_CALENDARS DMV query function."
+  },
+  "INFO.CATALOGS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the DBSCHEMA_CATALOGS DMV query function."
+  },
+  "INFO.CHANGEDPROPERTIES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_CHANGED_PROPERTIES DMV query function."
+  },
+  "INFO.COLUMNPARTITIONSTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.COLUMNPERMISSIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all column permissions in the current model with columns matching the schema rowset for column permissions objects."
+  },
+  "INFO.COLUMNS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all columns in the current model with columns matching the schema rowset for column objects."
+  },
+  "INFO.COLUMNSTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all column storages in the current model with columns matching the schema rowset for column storage objects."
+  },
+  "INFO.CSDLMETADATA": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns information about database metadata in XML format."
+  },
+  "INFO.CULTURES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all cultures in the current model with columns matching the schema rowset for culture objects."
+  },
+  "INFO.DATACOVERAGEDEFINITIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.DATASOURCES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_DATASOURCES DMV query function."
+  },
+  "INFO.DELTATABLEMETADATASTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.DEPENDENCIES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns information about the calculation dependency for a DAX query."
+  },
+  "INFO.DETAILROWSDEFINITIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all detail rows definitions in the current model with columns matching the schema rowset for detail rows definitions objects."
+  },
+  "INFO.DICTIONARYSTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.EXCLUDEDARTIFACTS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_EXCLUDED_ARTIFACTS DMV query function."
+  },
+  "INFO.EXPRESSIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all expressions in the current model with columns matching the schema rowset for expressions objects."
+  },
+  "INFO.EXTENDEDPROPERTIES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all extended properties in the current model with columns matching the schema rowset for extended properties objects."
+  },
+  "INFO.FORMATSTRINGDEFINITIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.FUNCTIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns information about the functions that are currently available for use in the DAX programming language."
+  },
+  "INFO.GENERALSEGMENTMAPSEGMENTMETADATASTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.GROUPBYCOLUMNS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.HIERARCHIES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_HIERARCHIES DMV query function."
+  },
+  "INFO.HIERARCHYSTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.KPIS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all KPIS in the current model with columns matching the schema rowset for KPI objects."
+  },
+  "INFO.LEVELS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all levels in the current model with columns matching the schema rowset for level objects."
+  },
+  "INFO.LINGUISTICMETADATA": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_LINGUISTIC_METADATA DMV query function."
+  },
+  "INFO.MEASURES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all measures in the current model with columns matching the schema rowset for measure objects."
+  },
+  "INFO.MODEL": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_MODEL DMV query function."
+  },
+  "INFO.OBJECTTRANSLATIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all object translations in the current model with columns matching the schema rowset for object translation objects."
+  },
+  "INFO.PARQUETFILESTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.PARTITIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_PARTITIONS DMV query function."
+  },
+  "INFO.PARTITIONSTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all partition storages in the current model with columns matching the schema rowset for partition storage objects."
+  },
+  "INFO.PERSPECTIVECOLUMNS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all perspective columns in the current model with columns matching the schema rowset for perspective columns objects."
+  },
+  "INFO.PERSPECTIVEHIERARCHIES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all perspective hierarchies in the current model with columns matching the schema rowset for perspective hierarchies objects."
+  },
+  "INFO.PERSPECTIVEMEASURES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all perspective measures in the current model with columns matching the schema rowset for perspective measures objects."
+  },
+  "INFO.PERSPECTIVES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all perspectives in the current model with columns matching the schema rowset for perspectives objects."
+  },
+  "INFO.PERSPECTIVETABLES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all perspective tables in the current model with columns matching the schema rowset for perspective tables objects."
+  },
+  "INFO.PROPERTIES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the DISCOVER_PROPERTIES DMV query function."
+  },
+  "INFO.QUERYGROUPS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.REFRESHPOLICIES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.RELATEDCOLUMNDETAILS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.RELATIONSHIPINDEXSTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.RELATIONSHIPS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_RELATIONSHIPS DMV query function."
+  },
+  "INFO.RELATIONSHIPSTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.ROLEMEMBERSHIPS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all role memberships in the current model with columns matching the schema rowset for role memberships objects."
+  },
+  "INFO.ROLES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all roles in the current model with columns matching the schema rowset for roles objects."
+  },
+  "INFO.SEGMENTMAPSTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all segment map storages in the current model with columns matching the schema rowset for segment map storage objects."
+  },
+  "INFO.SEGMENTSTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true
+  },
+  "INFO.STORAGEFILES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all storage files in the current model with columns matching the schema rowset for storage file objects."
+  },
+  "INFO.STORAGEFOLDERS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all storage folders in the current model with columns matching the schema rowset for storage folder objects."
+  },
+  "INFO.STORAGETABLECOLUMNS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns statistics about the columns of in-memory tables."
+  },
+  "INFO.STORAGETABLECOLUMNSEGMENTS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns information about the column segments used for storing data for in-memory tables."
+  },
+  "INFO.STORAGETABLES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns statistics about in-memory tables."
+  },
+  "INFO.TABLEPERMISSIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all table permissions in the current model with columns matching the schema rowset for table permissions objects."
+  },
+  "INFO.TABLES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all tables in the current model with columns matching the schema rowset for table objects."
+  },
+  "INFO.TABLESTORAGES": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all table storages in the current model with columns matching the schema rowset for table storage objects."
+  },
+  "INFO.USERDEFINEDFUNCTIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Represents the TMSCHEMA_FUNCTIONS DMV query function."
+  },
+  "INFO.VARIATIONS": {
+    "params": [
+      "RestrictionName",
+      "RestrictionValue"
+    ],
+    "variadic": true,
+    "description": "Returns a list of all variations in the current model with columns matching the schema rowset for variations objects."
+  },
+  "INFO.VIEW.COLUMNS": {
+    "params": [],
+    "description": "Returns a list of all columns in the current model."
+  },
+  "INFO.VIEW.MEASURES": {
+    "params": [],
+    "description": "Returns a list of all measures in the current model."
+  },
+  "INFO.VIEW.RELATIONSHIPS": {
+    "params": [],
+    "description": "Returns a list of all relationships in the current model."
+  },
+  "INFO.VIEW.TABLES": {
+    "params": [],
+    "description": "Returns a list of all tables in the current model."
+  },
+  "INT": {
+    "params": [
+      "Number"
+    ],
+    "description": "Rounds a number down to the nearest integer."
+  },
+  "INTERSECT": {
+    "params": [
+      "LeftTable",
+      "RightTable"
+    ],
+    "description": "Returns the rows of left-side table which appear in right-side table."
+  },
+  "INTRATE": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Investment",
+      "Redemption",
+      "Basis"
+    ],
+    "description": "Returns the interest rate for a fully invested security."
+  },
+  "IPMT": {
+    "params": [
+      "Rate",
+      "Per",
+      "Nper",
+      "Pv",
+      "Fv",
+      "Type"
+    ],
+    "description": "Returns the interest payment for a given period for an investment based on periodic, constant payments and a constant interest rate."
+  },
+  "ISAFTER": {
+    "params": [
+      "Value1",
+      "Value2",
+      "Order"
+    ],
+    "variadic": true,
+    "description": "Returns true if the list of Value1 parameters compares strictly after the list of Value2 parameters."
+  },
+  "ISATLEVEL": {
+    "params": [
+      "Column"
+    ],
+    "description": "Report whether the column is present at the current level."
+  },
+  "ISBLANK": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is blank, and returns TRUE or FALSE."
+  },
+  "ISBOOLEAN": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is a boolean value (TRUE or FALSE), and returns TRUE or FALSE. This is an alias of ISLOGICAL"
+  },
+  "ISCROSSFILTERED": {
+    "params": [
+      "TableNameOrColumnName"
+    ],
+    "description": "Returns true when the specified table or column is crossfiltered."
+  },
+  "ISCURRENCY": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is a fixed precision decimal number (currency), and returns TRUE or FALSE. This is an alias of ISDECIMAL"
+  },
+  "ISDATETIME": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is a Date/time, and returns TRUE or FALSE."
+  },
+  "ISDECIMAL": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is a fixed precision decimal number (currency), and returns TRUE or FALSE. This is an alias of ISCURRENCY"
+  },
+  "ISDOUBLE": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is a floating-point decimal number, and returns TRUE or FALSE."
+  },
+  "ISEMPTY": {
+    "params": [
+      "Table"
+    ],
+    "description": "Returns true if the specified table or table-expression is Empty."
+  },
+  "ISERROR": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is an error, and returns TRUE or FALSE."
+  },
+  "ISEVEN": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns TRUE if number is even, or FALSE if number is odd."
+  },
+  "ISFILTERED": {
+    "params": [
+      "TableNameOrColumnName"
+    ],
+    "description": "Returns true when there are direct filters on the specified column."
+  },
+  "ISINSCOPE": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns true when the specified column is the level in a hierarchy of levels."
+  },
+  "ISINT64": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is an integer, and returns TRUE or FALSE. This is an alias of ISINTEGER"
+  },
+  "ISINTEGER": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is an integer, and returns TRUE or FALSE. This is an alias of ISINT64"
+  },
+  "ISLOGICAL": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is a logical value (TRUE or FALSE), and returns TRUE or FALSE. This is an alias of ISBOOLEAN"
+  },
+  "ISNONTEXT": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is not text (blank cells are not text), and returns TRUE or FALSE."
+  },
+  "ISNUMBER": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is a number, and returns TRUE or FALSE."
+  },
+  "ISNUMERIC": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is an integer or decimal number, and returns TRUE or FALSE."
+  },
+  "ISO.CEILING": {
+    "params": [
+      "Number",
+      "Significance"
+    ],
+    "description": "Rounds a number up, to the nearest integer or to the nearest multiple of significance."
+  },
+  "ISODD": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns TRUE if number is odd, or FALSE if number is even."
+  },
+  "ISONORAFTER": {
+    "params": [
+      "Value1",
+      "Value2",
+      "Order"
+    ],
+    "variadic": true,
+    "description": "The IsOnOrAfter function is a boolean function that emulates the behavior of Start At clause and returns true for a row that meets all the conditions mentioned as parameters in this function."
+  },
+  "ISPMT": {
+    "params": [
+      "Rate",
+      "Per",
+      "Nper",
+      "Pv"
+    ],
+    "description": "Calculates the interest paid (or received) for the specified period of a loan (or investment) with even principal payments."
+  },
+  "ISSELECTEDMEASURE": {
+    "params": [
+      "Measure"
+    ],
+    "variadic": true,
+    "description": "Returns true if one of the specified measures is currently being evaluated."
+  },
+  "ISSTRING": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is a string, and returns TRUE or FALSE. This is an alias of ISTEXT"
+  },
+  "ISSUBTOTAL": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns TRUE if the current row contains a subtotal for a specified column and FALSE otherwise."
+  },
+  "ISTEXT": {
+    "params": [
+      "Value"
+    ],
+    "description": "Checks whether a value is text, and returns TRUE or FALSE. This is an alias of ISSTRING"
+  },
+  "KEEPFILTERS": {
+    "params": [
+      "Expression"
+    ],
+    "description": "Changes the CALCULATE"
+  },
+  "KEYWORDMATCH": {
+    "params": [
+      "MatchExpression",
+      "Text"
+    ],
+    "description": "Returns TRUE if there is a match between the MatchExpression and Text."
+  },
+  "LAST": {
+    "params": [
+      "Column",
+      "Axis",
+      "OrderBy",
+      "Blanks",
+      "Reset"
+    ],
+    "description": "The Last function retrieves a value in the Visual Calculation data grid from the last row of an axis."
+  },
+  "LASTDATE": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns last non blank date."
+  },
+  "LASTNONBLANK": {
+    "params": [
+      "ColumnName",
+      "Expression"
+    ],
+    "description": "Returns the last value in the column for which the expression has a non blank value."
+  },
+  "LASTNONBLANKVALUE": {
+    "params": [
+      "ColumnName",
+      "Expression"
+    ],
+    "description": "Returns the last non blank value of the expression that evaluated for the column."
+  },
+  "LCM": {
+    "params": [
+      "Number1",
+      "Number2"
+    ],
+    "description": "Returns the least common multiple of integers. The least common multiple is the smallest positive integer that is a multiple of both integer arguments number1, number2. Use LCM to add fractions with different denominators."
+  },
+  "LEFT": {
+    "params": [
+      "Text",
+      "NumberOfCharacters"
+    ],
+    "description": "Returns the specified number of characters from the start of a text string."
+  },
+  "LEN": {
+    "params": [
+      "Text"
+    ],
+    "description": "Returns the number of characters in a text string."
+  },
+  "LINEST": {
+    "params": [
+      "ColumnY",
+      "ColumnX",
+      "Const"
+    ],
+    "variadic": true,
+    "description": "Uses the Least Squares method to calculate a straight line that best fits the data, then returns a table describing the line. The equation for the line is of the form: y = m1*x1 + m2*x2 + … + b."
+  },
+  "LINESTX": {
+    "params": [
+      "Table",
+      "ExpressionY",
+      "ExpressionX",
+      "Const"
+    ],
+    "variadic": true,
+    "description": "Uses the Least Squares method to calculate a straight line that best fits the data, then returns a table describing the line. The data result from expressions evaluated for each row in a table."
+  },
+  "LN": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the natural logarithm of a number."
+  },
+  "LOG": {
+    "params": [
+      "Number",
+      "Base"
+    ],
+    "description": "Returns the logarithm of a number to the base you specify."
+  },
+  "LOG10": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the base-10 logarithm of a number."
+  },
+  "LOOKUP": {
+    "params": [
+      "Result_ColumnOrExpression",
+      "Search_Column",
+      "Search_Value",
+      "AssociatedColumnsBehavior"
+    ],
+    "variadic": true,
+    "description": "Identifies cells where specified columns match evaluated expressions, and retrieves a column value (only when a single cell is identified) or calculates an expression’s value from those matching cells. Filter context from columns not specified will be applied implicitly."
+  },
+  "LOOKUPVALUE": {
+    "params": [
+      "Result_ColumnName",
+      "Search_ColumnName",
+      "Search_Value",
+      "Alternate_Result"
+    ],
+    "variadic": true,
+    "description": "Retrieves a value from a table."
+  },
+  "LOOKUPWITHTOTALS": {
+    "params": [
+      "Result_ColumnOrExpression",
+      "Search_Column",
+      "Search_Value"
+    ],
+    "variadic": true,
+    "description": "Identifies cells where specified columns match evaluated expressions, and retrieves a column value (only when a single cell is identified) or calculates an expression’s value from those matching cells. LOOKUPWITHTOTALS defaults the non-specified columns to the total, whereas LOOKUP"
+  },
+  "LOWER": {
+    "params": [
+      "Text"
+    ],
+    "description": "Converts all letters in a text string to lowercase."
+  },
+  "MATCHBY": {
+    "params": [
+      "MatchBy_ColumnName"
+    ],
+    "variadic": true,
+    "description": "The columns used to determine how to match data and identify the current row. Can only be used within a Window function."
+  },
+  "MAX": {
+    "params": [
+      "ColumnNameOrScalar1",
+      "Scalar2"
+    ],
+    "description": "Returns the largest value in a column, or the larger value between two scalar expressions. Ignores logical values. Strings are compared according to alphabetical order."
+  },
+  "MAXA": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns the largest value in a column. Does not ignore logical values and text."
+  },
+  "MAXX": {
+    "params": [
+      "Table",
+      "Expression",
+      "Variant"
+    ],
+    "description": "Returns the largest value that results from evaluating an expression for each row of a table. Strings are compared according to alphabetical order."
+  },
+  "MDURATION": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Coupon",
+      "Yld",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the modified Macauley duration for a security with an assumed par value of $100."
+  },
+  "MEDIAN": {
+    "params": [
+      "Column"
+    ],
+    "description": "Returns the 50th percentile of values in a column."
+  },
+  "MEDIANX": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Returns the 50th percentile of an expression values in a table."
+  },
+  "MID": {
+    "params": [
+      "Text",
+      "StartPosition",
+      "NumberOfCharacters"
+    ],
+    "description": "Returns a string of characters from the middle of a text string, given a starting position and length."
+  },
+  "MIN": {
+    "params": [
+      "ColumnNameOrScalar1",
+      "Scalar2"
+    ],
+    "description": "Returns the smallest value in a column, or the smaller value between two scalar expressions. Ignores logical values. Strings are compared according to alphabetical order."
+  },
+  "MINA": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns the smallest value in a column. Does not ignore logical values and text."
+  },
+  "MINUTE": {
+    "params": [
+      "Datetime"
+    ],
+    "description": "Returns a number from 0 to 59 representing the minute."
+  },
+  "MINX": {
+    "params": [
+      "Table",
+      "Expression",
+      "Variant"
+    ],
+    "description": "Returns the smallest value that results from evaluating an expression for each row of a table. Strings are compared according to alphabetical order."
+  },
+  "MOD": {
+    "params": [
+      "Number",
+      "Divisor"
+    ],
+    "description": "Returns the remainder after a number is divided by a divisor."
+  },
+  "MONTH": {
+    "params": [
+      "Date"
+    ],
+    "description": "Returns a number from 1 (January) to 12 (December) representing the month."
+  },
+  "MOVINGAVERAGE": {
+    "params": [
+      "Column",
+      "WindowSize",
+      "IncludeCurrent",
+      "Axis",
+      "OrderBy",
+      "Blanks",
+      "Reset"
+    ],
+    "description": "Calculates a moving average along the specified axis of the Visual Calculation data grid."
+  },
+  "MROUND": {
+    "params": [
+      "Number",
+      "Multiple"
+    ],
+    "description": "Returns a number rounded to the desired multiple."
+  },
+  "NAMEOF": {
+    "params": [
+      "Value",
+      "Component",
+      "Escaped"
+    ],
+    "description": "Returns the name of a table, column, measure, or calendar as a text string. Optional parameters control which component of the name is returned and how the result is escaped."
+  },
+  "NATURALINNERJOIN": {
+    "params": [
+      "LeftTable",
+      "RightTable"
+    ],
+    "description": "Joins the Left table with right table using the Inner Join semantics."
+  },
+  "NATURALJOINUSAGE": {
+    "params": [
+      "Expression"
+    ],
+    "description": "Adds a table as Natural Join into filter context."
+  },
+  "NATURALLEFTOUTERJOIN": {
+    "params": [
+      "LeftTable",
+      "RightTable"
+    ],
+    "description": "Joins the Left table with right table using the Left Outer Join semantics."
+  },
+  "NETWORKDAYS": {
+    "params": [
+      "start_date",
+      "end_date",
+      "weekend",
+      "holidays"
+    ],
+    "description": "Returns the number of whole workdays between two dates (inclusive) using parameters to indicate which and how many days are weekend days. Weekend days and any days that are specified as holidays are not considered as workdays."
+  },
+  "NEXT": {
+    "params": [
+      "Column",
+      "Steps",
+      "Axis",
+      "OrderBy",
+      "Blanks",
+      "Reset"
+    ],
+    "description": "The Next function retrieves a value in the next row of an axis in the Visual Calculation data grid."
+  },
+  "NEXTDAY": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns a next day."
+  },
+  "NEXTMONTH": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns a next month."
+  },
+  "NEXTQUARTER": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns a next quarter."
+  },
+  "NEXTWEEK": {
+    "params": [
+      "Calendar"
+    ],
+    "description": "Returns a next week."
+  },
+  "NEXTYEAR": {
+    "params": [
+      "Dates",
+      "YearEndDate"
+    ],
+    "description": "Returns a next year."
+  },
+  "NOMINAL": {
+    "params": [
+      "Effect_rate",
+      "Npery"
+    ],
+    "description": "Returns the nominal annual interest rate, given the effective rate and the number of compounding periods per year."
+  },
+  "NONFILTER": {
+    "params": [
+      "TableExpression"
+    ],
+    "description": "Modifies how filters are applied while evaluating a GROUPCROSSAPPLY"
+  },
+  "NONVISUAL": {
+    "params": [
+      "Expression"
+    ],
+    "description": "Mark the filter as NonVisual."
+  },
+  "NORM.DIST": {
+    "params": [
+      "X",
+      "Mean",
+      "Standard_dev",
+      "Cumulative"
+    ],
+    "description": "Returns the normal distribution for the specified mean and standard deviation."
+  },
+  "NORM.INV": {
+    "params": [
+      "Probability",
+      "Mean",
+      "Standard_dev"
+    ],
+    "description": "Returns the inverse of the normal cumulative distribution for the specified mean and standard deviation."
+  },
+  "NORM.S.DIST": {
+    "params": [
+      "Z",
+      "Cumulative"
+    ],
+    "description": "Returns the standard normal distribution (has a mean of zero and a standard deviation of one)."
+  },
+  "NORM.S.INV": {
+    "params": [
+      "Probability"
+    ],
+    "description": "Returns the inverse of the standard normal cumulative distribution. The distribution has a mean of zero and a standard deviation of one."
+  },
+  "NOT": {
+    "params": [
+      "Logical"
+    ],
+    "description": "Changes FALSE to TRUE, or TRUE to FALSE."
+  },
+  "NOW": {
+    "params": [],
+    "description": "Returns the current date and time in datetime format."
+  },
+  "NPER": {
+    "params": [
+      "Rate",
+      "Pmt",
+      "Pv",
+      "Fv",
+      "Type"
+    ],
+    "description": "Returns the number of periods for an investment based on periodic, constant payments and a constant interest rate."
+  },
+  "ODD": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns number rounded up to the nearest odd integer."
+  },
+  "ODDFPRICE": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Issue",
+      "First_coupon",
+      "Rate",
+      "Yld",
+      "Redemption",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the price per $100 face value of a security having an odd (short or long) first period."
+  },
+  "ODDFYIELD": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Issue",
+      "First_coupon",
+      "Rate",
+      "Pr",
+      "Redemption",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the yield of a security that has an odd (short or long) first period."
+  },
+  "ODDLPRICE": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Last_interest",
+      "Rate",
+      "Yld",
+      "Redemption",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the price per $100 face value of a security having an odd (short or long) last period."
+  },
+  "ODDLYIELD": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Last_interest",
+      "Rate",
+      "Pr",
+      "Redemption",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the yield of a security that has an odd (short or long) last period."
+  },
+  "OFFSET": {
+    "params": [
+      "Delta",
+      "Relation",
+      "OrderBy",
+      "Blanks",
+      "PartitionBy",
+      "MatchBy",
+      "Reset"
+    ],
+    "description": "Retrieves a single row from a relation by moving a number of rows within the specified partition, sorted by the specified order or on the axis specified."
+  },
+  "OPENINGBALANCEMONTH": {
+    "params": [
+      "Expression",
+      "Dates",
+      "Filter"
+    ],
+    "description": "Evaluates the specified expression for the date corresponding to the end of the previous month after applying specified filters."
+  },
+  "OPENINGBALANCEQUARTER": {
+    "params": [
+      "Expression",
+      "Dates",
+      "Filter"
+    ],
+    "description": "Evaluates the specified expression for the date corresponding to the end of the previous quarter after applying specified filters."
+  },
+  "OPENINGBALANCEWEEK": {
+    "params": [
+      "Expression",
+      "Calendar",
+      "Filter"
+    ],
+    "description": "Evaluates the specified expression for the date corresponding to the end of the previous week after applying specified filters."
+  },
+  "OPENINGBALANCEYEAR": {
+    "params": [
+      "Expression",
+      "Dates",
+      "Filter",
+      "YearEndDate"
+    ],
+    "description": "Evaluates the specified expression for the date corresponding to the end of the previous year after applying specified filters."
+  },
+  "OR": {
+    "params": [
+      "Logical1",
+      "Logical2"
+    ],
+    "description": "Returns TRUE if any of the arguments are TRUE, and returns FALSE if all arguments are FALSE."
+  },
+  "ORDERBY": {
+    "params": [
+      "OrderBy_Expression",
+      "OrderBy_Direction"
+    ],
+    "variadic": true,
+    "description": "The expressions and order directions used to determine the sort order within each partition. Can only be used within a Window function."
+  },
+  "PARALLELPERIOD": {
+    "params": [
+      "Dates",
+      "NumberOfIntervals",
+      "Interval"
+    ],
+    "description": "Returns a parallel period of dates by the given set of dates and a specified interval."
+  },
+  "PARTITIONBY": {
+    "params": [
+      "PartitionBy_ColumnName"
+    ],
+    "variadic": true,
+    "description": "The columns used to determine how to partition the data. Can only be used within a Window function."
+  },
+  "PATH": {
+    "params": [
+      "ID_ColumnName",
+      "Parent_ColumnName"
+    ],
+    "description": "Returns a string which contains a delimited list of IDs, starting with the top/root of a hierarchy and ending with the specified ID."
+  },
+  "PATHCONTAINS": {
+    "params": [
+      "Path",
+      "Item"
+    ],
+    "description": "Returns TRUE if the specified Item exists within the specified Path."
+  },
+  "PATHITEM": {
+    "params": [
+      "Path",
+      "Position",
+      "Type"
+    ],
+    "description": "Returns the nth item in the delimited list produced by the Path function."
+  },
+  "PATHITEMREVERSE": {
+    "params": [
+      "Path",
+      "Position",
+      "Type"
+    ],
+    "description": "Returns the nth item in the delimited list produced by the Path function, counting backwards from the last item in the path."
+  },
+  "PATHLENGTH": {
+    "params": [
+      "Path"
+    ],
+    "description": "Returns returns the number of items in a particular path string. This function returns 1 for the path generated for an ID at the top/root of a hierarchy."
+  },
+  "PDURATION": {
+    "params": [
+      "Rate",
+      "Pv",
+      "Fv"
+    ],
+    "description": "Returns the number of periods required by an investment to reach a specified value."
+  },
+  "PERCENTILE.EXC": {
+    "params": [
+      "Column",
+      "K"
+    ],
+    "description": "Returns the k-th (exclusive) percentile of values in a column."
+  },
+  "PERCENTILE.INC": {
+    "params": [
+      "Column",
+      "K"
+    ],
+    "description": "Returns the k-th (inclusive) percentile of values in a column."
+  },
+  "PERCENTILEX.EXC": {
+    "params": [
+      "Table",
+      "Expression",
+      "K"
+    ],
+    "description": "Returns the k-th (exclusive) percentile of an expression values in a table."
+  },
+  "PERCENTILEX.INC": {
+    "params": [
+      "Table",
+      "Expression",
+      "K"
+    ],
+    "description": "Returns the k-th (inclusive) percentile of an expression values in a table."
+  },
+  "PERMUT": {
+    "params": [
+      "Number",
+      "Number_chosen"
+    ],
+    "description": "Returns the number of permutations for a given number of objects that can be selected from number objects. A permutation is any set or subset of objects or events where internal order is significant. Permutations are different from combinations, for which the internal order is not significant. Use this function for lottery-style probability calculations."
+  },
+  "PI": {
+    "params": [],
+    "description": "Returns the value of π, 3.14159265358979, accurate to 15 digits."
+  },
+  "PMT": {
+    "params": [
+      "Rate",
+      "Nper",
+      "Pv",
+      "Fv",
+      "Type"
+    ],
+    "description": "Calculates the payment for a loan based on constant payments and a constant interest rate."
+  },
+  "POISSON.DIST": {
+    "params": [
+      "X",
+      "Mean",
+      "Cumulative"
+    ],
+    "description": "Returns the Poisson distribution. A common application of the Poisson distribution is predicting the number of events over a specific time, such as the number of cars arriving at a toll plaza in 1 minute."
+  },
+  "POWER": {
+    "params": [
+      "Number",
+      "Power"
+    ],
+    "description": "Returns the result of a number raised to a power."
+  },
+  "PPMT": {
+    "params": [
+      "Rate",
+      "Per",
+      "Nper",
+      "Pv",
+      "Fv",
+      "Type"
+    ],
+    "description": "Returns the payment on the principal for a given period for an investment based on periodic, constant payments and a constant interest rate."
+  },
+  "PREVIOUS": {
+    "params": [
+      "Column",
+      "Steps",
+      "Axis",
+      "OrderBy",
+      "Blanks",
+      "Reset"
+    ],
+    "description": "The Previous function retrieves a value in the previous row of an axis in the Visual Calculation data grid."
+  },
+  "PREVIOUSDAY": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns a previous day."
+  },
+  "PREVIOUSMONTH": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns a previous month."
+  },
+  "PREVIOUSQUARTER": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns a previous quarter."
+  },
+  "PREVIOUSWEEK": {
+    "params": [
+      "Calendar"
+    ],
+    "description": "Returns a previous week."
+  },
+  "PREVIOUSYEAR": {
+    "params": [
+      "Dates",
+      "YearEndDate"
+    ],
+    "description": "Returns a previous year."
+  },
+  "PRICE": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Rate",
+      "Yld",
+      "Redemption",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the price per $100 face value of a security that pays periodic interest."
+  },
+  "PRICEDISC": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Discount",
+      "Redemption",
+      "Basis"
+    ],
+    "description": "Returns the price per $100 face value of a discounted security."
+  },
+  "PRICEMAT": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Issue",
+      "Rate",
+      "Yld",
+      "Basis"
+    ],
+    "description": "Returns the price per $100 face value of a security that pays interest at maturity."
+  },
+  "PRODUCT": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns the product of given column reference."
+  },
+  "PRODUCTX": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Returns the product of an expression values in a table."
+  },
+  "PV": {
+    "params": [
+      "Rate",
+      "Nper",
+      "Pmt",
+      "Fv",
+      "Type"
+    ],
+    "description": "calculates the present value of a loan or an investment, based on a constant interest rate. You can use PV with either periodic, constant payments (such as a mortgage or other loan), or a future value that’s your investment goal."
+  },
+  "QUARTER": {
+    "params": [
+      "Date"
+    ],
+    "description": "Returns a number from 1 (January-March) to 4 (October-December) representing the quarter."
+  },
+  "QUOTIENT": {
+    "params": [
+      "Numerator",
+      "Denominator"
+    ],
+    "description": "Returns the integer portion of a division."
+  },
+  "RADIANS": {
+    "params": [
+      "Number"
+    ],
+    "description": "Converts degrees to radians."
+  },
+  "RAND": {
+    "params": [],
+    "description": "Returns a random number greater than or equal to 0 and less than 1, evenly distributed. Random numbers change on recalculation."
+  },
+  "RANDBETWEEN": {
+    "params": [
+      "Bottom",
+      "Top"
+    ],
+    "description": "Returns a random number between the numbers you specify."
+  },
+  "RANGE": {
+    "params": [
+      "Step",
+      "IncludeCurrent",
+      "Axis",
+      "OrderBy",
+      "Blanks",
+      "Reset"
+    ],
+    "description": "Retrieves a range of rows within the specified axis, relative to the current row."
+  },
+  "RANK": {
+    "params": [
+      "Ties",
+      "Relation",
+      "OrderBy",
+      "Blanks",
+      "PartitionBy",
+      "MatchBy",
+      "Reset"
+    ],
+    "description": "Returns the rank for the current context within the specified partition sorted by the specified order or on the axis specified."
+  },
+  "RANK.EQ": {
+    "params": [
+      "Value",
+      "ColumnName",
+      "Order"
+    ],
+    "description": "Returns the rank of a number in a column of numbers. If more than one value has the same rank, the top rank of that set of values is returned."
+  },
+  "RANKX": {
+    "params": [
+      "Table",
+      "Expression",
+      "Value",
+      "Order",
+      "Ties"
+    ],
+    "description": "Returns the rank of an expression evaluated in the current context in the list of values for the expression evaluated for each row in the specified table."
+  },
+  "RATE": {
+    "params": [
+      "Nper",
+      "Pmt",
+      "Pv",
+      "Fv",
+      "Type",
+      "Guess"
+    ],
+    "description": "Returns the interest rate per period of an annuity. RATE is calculated by iteration and can have zero or more solutions. If the successive results of RATE do not converge to within 0.0000001 after 20 iterations, RATE returns an error."
+  },
+  "RECEIVED": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Investment",
+      "Discount",
+      "Basis"
+    ],
+    "description": "Returns the amount received at maturity for a fully invested security."
+  },
+  "RELATED": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Returns a related value from another table."
+  },
+  "RELATEDTABLE": {
+    "params": [
+      "Table"
+    ],
+    "description": "Returns the related tables filtered so that it only includes the related rows."
+  },
+  "REMOVEFILTERS": {
+    "params": [
+      "TableNameOrColumnName",
+      "ColumnName"
+    ],
+    "variadic": true,
+    "description": "Clear filters from the specified tables or columns."
+  },
+  "REPLACE": {
+    "params": [
+      "OldText",
+      "StartPosition",
+      "NumberOfCharacters",
+      "NewText"
+    ],
+    "description": "Replaces part of a text string with a different text string."
+  },
+  "REPT": {
+    "params": [
+      "Text",
+      "NumberOfTimes"
+    ],
+    "description": "Repeats text a given number of times. Use REPT to fill a cell with a number of instances of a text string."
+  },
+  "RIGHT": {
+    "params": [
+      "Text",
+      "NumberOfCharacters"
+    ],
+    "description": "Returns the specified number of characters from the end of a text string."
+  },
+  "ROLLUP": {
+    "params": [
+      "GroupBy_ColumnName"
+    ],
+    "variadic": true,
+    "description": "Identifies a subset of columns specified in the call to SUMMARIZE"
+  },
+  "ROLLUPADDISSUBTOTAL": {
+    "params": [
+      "GrandtotalFilter",
+      "GroupBy_ColumnName",
+      "Name",
+      "GroupLevelFilter"
+    ],
+    "variadic": true,
+    "description": "Identifies a subset of columns specified in the call to SUMMARIZECOLUMNS"
+  },
+  "ROLLUPGROUP": {
+    "params": [
+      "GroupBy_ColumnName"
+    ],
+    "variadic": true,
+    "description": "Identifies a subset of columns specified in the call to SUMMARIZE"
+  },
+  "ROLLUPISSUBTOTAL": {
+    "params": [
+      "GrandtotalFilter",
+      "GroupBy_ColumnName",
+      "IsSubtotal_ColumnName",
+      "GroupLevelFilter"
+    ],
+    "variadic": true,
+    "description": "Pairs up the rollup groups with the column added by ROLLUPADDISSUBTOTAL"
+  },
+  "ROUND": {
+    "params": [
+      "Number",
+      "NumberOfDigits"
+    ],
+    "description": "Rounds a number to a specified number of digits."
+  },
+  "ROUNDDOWN": {
+    "params": [
+      "Number",
+      "NumberOfDigits"
+    ],
+    "description": "Rounds a number down, toward zero."
+  },
+  "ROUNDUP": {
+    "params": [
+      "Number",
+      "NumberOfDigits"
+    ],
+    "description": "Rounds a number up, away from zero."
+  },
+  "ROW": {
+    "params": [
+      "Name",
+      "Expression"
+    ],
+    "variadic": true,
+    "description": "Returns a single row table with new columns specified by the DAX expressions."
+  },
+  "ROWNUMBER": {
+    "params": [
+      "Relation",
+      "OrderBy",
+      "Blanks",
+      "PartitionBy",
+      "MatchBy",
+      "Reset"
+    ],
+    "description": "Returns the unique rank for the current context within the specified partition sorted by the specified order or on the axis specified."
+  },
+  "RRI": {
+    "params": [
+      "Nper",
+      "Pv",
+      "Fv"
+    ],
+    "description": "Returns an equivalent interest rate for the growth of an investment."
+  },
+  "RUNNINGSUM": {
+    "params": [
+      "Column",
+      "Axis",
+      "OrderBy",
+      "Blanks",
+      "Reset"
+    ],
+    "description": "Calculates a running sum along the specified axis of the Visual Calculation data grid."
+  },
+  "SAMEPERIODLASTYEAR": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns a set of dates in the current selection from the previous year."
+  },
+  "SAMPLE": {
+    "params": [
+      "Size",
+      "Table",
+      "OrderBy",
+      "Order"
+    ],
+    "variadic": true,
+    "description": "Returns a sample subset from a given table expression."
+  },
+  "SAMPLEAXISWITHLOCALMINMAX": {
+    "params": [
+      "Size",
+      "Table",
+      "Axis",
+      "Measure",
+      "MinResolution",
+      "DynamicSeries",
+      "DynamicSeriesSelectionCriteria",
+      "DynamicSeriesSelectionOrder",
+      "MaxResolution",
+      "MaxDynamicSeries",
+      "MaxIterations"
+    ],
+    "variadic": true,
+    "description": "Returns a subset from a table expression that is obtained by binning the primary X-Axis into equal-sized bins and then preserving the local min/max for each bin across different series."
+  },
+  "SAMPLECARTESIANPOINTSBYCOVER": {
+    "params": [
+      "Size",
+      "Table",
+      "XAxis",
+      "YAxis",
+      "Radius",
+      "MaxMinRatio",
+      "MaxBlankRatio"
+    ],
+    "description": "Returns a sample subset from a given table expression that is obtained by plotting the rows as points in a 2D space, based on the input coordinates and radius columns, and then removing overlapping points."
+  },
+  "SEARCH": {
+    "params": [
+      "FindText",
+      "WithinText",
+      "StartPosition",
+      "NotFoundValue"
+    ],
+    "description": "Returns the starting position of one text string within another text string. SEARCH is not case-sensitive, but it is accent-sensitive."
+  },
+  "SECOND": {
+    "params": [
+      "Datetime"
+    ],
+    "description": "Returns a number from 0 to 59 representing the second."
+  },
+  "SELECTCOLUMNS": {
+    "params": [
+      "Table",
+      "Name",
+      "Expression"
+    ],
+    "variadic": true,
+    "description": "Returns a table with selected columns from the table and new columns specified by the DAX expressions."
+  },
+  "SELECTEDMEASURE": {
+    "params": [],
+    "description": "Returns the measure that is currently being evaluated."
+  },
+  "SELECTEDMEASUREFORMATSTRING": {
+    "params": [],
+    "description": "Returns format string for the measure that is currently being evaluated."
+  },
+  "SELECTEDMEASURENAME": {
+    "params": [],
+    "description": "Returns name of the measure that is currently being evaluated."
+  },
+  "SELECTEDVALUE": {
+    "params": [
+      "ColumnName",
+      "AlternateResult"
+    ],
+    "description": "Returns the value when there’s only one value in the specified column, otherwise returns the alternate result."
+  },
+  "SHADOWCLUSTER": {
+    "params": [
+      "TableExpression"
+    ],
+    "description": "Modifies how filters are applied while evaluating a GROUPCROSSAPPLY"
+  },
+  "SIGN": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the sign of a number: 1 if the number is positive, zero if the number is zero, or -1 if the number is negative."
+  },
+  "SIN": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the sine of the given angle."
+  },
+  "SINH": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the hyperbolic sine of a number."
+  },
+  "SLN": {
+    "params": [
+      "Cost",
+      "Salvage",
+      "Life"
+    ],
+    "description": "Returns the straight-line depreciation of an asset for one period."
+  },
+  "SQRT": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the square root of a number."
+  },
+  "SQRTPI": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the square root of (number * pi)."
+  },
+  "STARTOFMONTH": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns the start of month."
+  },
+  "STARTOFQUARTER": {
+    "params": [
+      "Dates"
+    ],
+    "description": "Returns the start of quarter."
+  },
+  "STARTOFWEEK": {
+    "params": [
+      "Calendar"
+    ],
+    "description": "Returns the start of week."
+  },
+  "STARTOFYEAR": {
+    "params": [
+      "Dates",
+      "YearEndDate"
+    ],
+    "description": "Returns the start of year."
+  },
+  "STDEV.P": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Calculates standard deviation based on the entire population given as arguments. Ignores logical values and text."
+  },
+  "STDEV.S": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Estimates standard deviation based on a sample. Ignores logical values and text in the sample."
+  },
+  "STDEVX.P": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Estimates standard deviation based on the entire population that results from evaluating an expression for each row of a table."
+  },
+  "STDEVX.S": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Estimates standard deviation based on a sample that results from evaluating an expression for each row of a table."
+  },
+  "SUBSTITUTE": {
+    "params": [
+      "Text",
+      "OldText",
+      "NewText",
+      "InstanceNumber"
+    ],
+    "description": "Replaces existing text with new text in a text string."
+  },
+  "SUBSTITUTEWITHINDEX": {
+    "params": [
+      "Table",
+      "Name",
+      "SemiJoinIndexTable",
+      "Expression",
+      "Order"
+    ],
+    "variadic": true,
+    "description": "Returns a table which represents the semijoin of two tables supplied and for which the common set of columns are replaced by a 0-based index column. The index is based on the rows of the second table sorted by specified order expressions."
+  },
+  "SUM": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Adds all the numbers in a column."
+  },
+  "SUMMARIZE": {
+    "params": [
+      "Table",
+      "GroupBy_ColumnName",
+      "Name",
+      "Expression"
+    ],
+    "variadic": true,
+    "description": "Creates a summary of the input table grouped by the specified columns."
+  },
+  "SUMMARIZECOLUMNS": {
+    "params": [
+      "GroupBy_ColumnName",
+      "FilterTable",
+      "Name",
+      "Expression"
+    ],
+    "variadic": true,
+    "description": "Create a summary table for the requested totals over set of groups."
+  },
+  "SUMX": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Returns the sum of an expression evaluated for each row in a table."
+  },
+  "SWITCH": {
+    "params": [
+      "Expression",
+      "Value",
+      "Result",
+      "Else"
+    ],
+    "variadic": true,
+    "description": "Returns different results depending on the value of an expression."
+  },
+  "SYD": {
+    "params": [
+      "Cost",
+      "Salvage",
+      "Life",
+      "Per"
+    ],
+    "description": "Returns the sum-of-years’ digits depreciation of an asset for a specified period."
+  },
+  "T.DIST": {
+    "params": [
+      "X",
+      "Deg_freedom",
+      "Cumulative"
+    ],
+    "description": "Returns the Student’s left-tailed t-distribution."
+  },
+  "T.DIST.2T": {
+    "params": [
+      "X",
+      "Deg_freedom"
+    ],
+    "description": "Returns the two-tailed Student’s t-distribution."
+  },
+  "T.DIST.RT": {
+    "params": [
+      "X",
+      "Deg_freedom"
+    ],
+    "description": "Returns the right-tailed Student’s t-distribution."
+  },
+  "T.INV": {
+    "params": [
+      "Probability",
+      "Deg_freedom"
+    ],
+    "description": "Returns the left-tailed inverse of the Student’s t-distribution."
+  },
+  "T.INV.2T": {
+    "params": [
+      "Probability",
+      "Deg_freedom"
+    ],
+    "description": "Returns the two-tailed inverse of the Student’s t-distribution."
+  },
+  "TABLEOF": {
+    "params": [
+      "Reference"
+    ],
+    "description": "Returns the table that the specified column, measure, or calendar belongs to."
+  },
+  "TAN": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the tangent of the given angle."
+  },
+  "TANH": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the hyperbolic tangent of a number."
+  },
+  "TBILLEQ": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Discount"
+    ],
+    "description": "Returns the bond-equivalent yield for a Treasury bill."
+  },
+  "TBILLPRICE": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Discount"
+    ],
+    "description": "Returns the price per $100 face value for a Treasury bill."
+  },
+  "TBILLYIELD": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Pr"
+    ],
+    "description": "Returns the yield for a Treasury bill."
+  },
+  "TIME": {
+    "params": [
+      "Hour",
+      "Minute",
+      "Second"
+    ],
+    "description": "Converts hours, minutes, and seconds given as numbers to a time in datetime format."
+  },
+  "TIMEVALUE": {
+    "params": [
+      "TimeText"
+    ],
+    "description": "Converts a time in text format to a time in datetime format."
+  },
+  "TOCSV": {
+    "params": [
+      "Table",
+      "MaxRows",
+      "Delimiter",
+      "IncludeHeaders"
+    ],
+    "description": "Converts the records of a table into a CSV (comma-separated values) text."
+  },
+  "TODAY": {
+    "params": [],
+    "description": "Returns the current date in datetime format."
+  },
+  "TOJSON": {
+    "params": [
+      "Table",
+      "MaxRows"
+    ],
+    "description": "Converts the records of a table into a JSON text."
+  },
+  "TOPN": {
+    "params": [
+      "N_Value",
+      "Table",
+      "OrderBy_Expression",
+      "Order"
+    ],
+    "variadic": true,
+    "description": "Returns a given number of top rows according to a specified expression."
+  },
+  "TOPNPERLEVEL": {
+    "params": [
+      "Rows",
+      "Table",
+      "LevelsDefinition",
+      "NodesExpanded",
+      "LevelsBoundaries",
+      "RestartIndicatorColumnName"
+    ]
+  },
+  "TOPNSKIP": {
+    "params": [
+      "Rows",
+      "Skip",
+      "Table",
+      "OrderBy_Expression",
+      "Order"
+    ],
+    "variadic": true,
+    "description": "Retrieves a number of rows from a table efficiently, skipping a number of rows. Compared to TOPN"
+  },
+  "TOTALMTD": {
+    "params": [
+      "Expression",
+      "Dates",
+      "Filter"
+    ],
+    "description": "Evaluates the specified expression over the interval which begins on the first of the month and ends with the last date in the specified date column (or in the evaluation context if a calendar reference is provided) after applying specified filters."
+  },
+  "TOTALQTD": {
+    "params": [
+      "Expression",
+      "Dates",
+      "Filter"
+    ],
+    "description": "Evaluates the specified expression over the interval which begins on the first day of the quarter and ends with the last date in the specified date column (or in the evaluation context if a calendar reference is provided) after applying specified filters."
+  },
+  "TOTALWTD": {
+    "params": [
+      "Expression",
+      "Calendar",
+      "Filter"
+    ],
+    "description": "Evaluates the specified expression over the interval which begins on the first day of the week and ends with the last date in the evaluation context after applying specified filters."
+  },
+  "TOTALYTD": {
+    "params": [
+      "Expression",
+      "Dates",
+      "Filter",
+      "YearEndDate"
+    ],
+    "description": "Evaluates the specified expression over the interval which begins on the first day of the year and ends with the last date in the specified date column (or in the evaluation context if a calendar reference is provided) after applying specified filters."
+  },
+  "TREATAS": {
+    "params": [
+      "Expression",
+      "ColumnName"
+    ],
+    "variadic": true,
+    "description": "Treats the columns of the input table as columns from other tables. For each column, filters out any values that are not present in its respective output column."
+  },
+  "TRIM": {
+    "params": [
+      "Text"
+    ],
+    "description": "Removes all spaces from a text string except for single spaces between words."
+  },
+  "TRUE": {
+    "params": [],
+    "description": "Returns the logical value TRUE."
+  },
+  "TRUNC": {
+    "params": [
+      "Number",
+      "NumberOfDigits"
+    ],
+    "description": "Truncates a number to an integer by removing the decimal, or fractional, part of the number."
+  },
+  "UNICHAR": {
+    "params": [
+      "Number"
+    ],
+    "description": "Returns the Unicode character that is referenced by the given numeric value."
+  },
+  "UNICODE": {
+    "params": [
+      "Text"
+    ],
+    "description": "Returns the number (code point) corresponding to the first character of the text."
+  },
+  "UNION": {
+    "params": [
+      "Table"
+    ],
+    "variadic": true,
+    "description": "Returns the union of the tables whose columns match."
+  },
+  "UPPER": {
+    "params": [
+      "Text"
+    ],
+    "description": "Converts a text string to all uppercase letters."
+  },
+  "USERCULTURE": {
+    "params": [],
+    "description": "Returns the culture code for the user, based on their operating system or browser settings."
+  },
+  "USERELATIONSHIP": {
+    "params": [
+      "ColumnName1",
+      "ColumnName2"
+    ],
+    "description": "Specifies an existing relationship to be used in the evaluation of a DAX expression. The relationship is defined by naming, as arguments, the two columns that serve as endpoints."
+  },
+  "USERNAME": {
+    "params": [],
+    "description": "Returns the domain name and user name of the current connection with the format of domain-name\\user-name."
+  },
+  "USEROBJECTID": {
+    "params": [],
+    "description": "Returns the current user’s Object ID from Azure AD for Azure Analysis Server and the current user’s SID for on-premise Analysis Server."
+  },
+  "USERPRINCIPALNAME": {
+    "params": [],
+    "description": "Returns the user principal name."
+  },
+  "UTCNOW": {
+    "params": [],
+    "description": "Returns the current date and time in datetime format expressed in Coordinated Universal Time (UTC)."
+  },
+  "UTCTODAY": {
+    "params": [],
+    "description": "Returns the current date in datetime format expressed in Coordinated Universal Time (UTC)."
+  },
+  "VALUE": {
+    "params": [
+      "Text"
+    ],
+    "description": "Converts a text string that represents a number to a number."
+  },
+  "VALUES": {
+    "params": [
+      "TableNameOrColumnName"
+    ],
+    "description": "When a column name is given, returns a single-column table of unique values. When a table name is given, returns a table with the same columns and all the rows of the table (including duplicates) with the additional blank row"
+  },
+  "VAR.P": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Calculates variance based on the entire population. Ignores logical values and text in the population."
+  },
+  "VAR.S": {
+    "params": [
+      "ColumnName"
+    ],
+    "description": "Estimates variance based on a sample. Ignores logical values and text in the sample."
+  },
+  "VARX.P": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Estimates variance based on the entire population that results from evaluating an expression for each row of a table."
+  },
+  "VARX.S": {
+    "params": [
+      "Table",
+      "Expression"
+    ],
+    "description": "Estimates variance based on a sample that results from evaluating an expression for each row of a table."
+  },
+  "VDB": {
+    "params": [
+      "Cost",
+      "Salvage",
+      "Life",
+      "Start_period",
+      "End_period",
+      "Factor",
+      "No_switch"
+    ],
+    "description": "Returns the depreciation of an asset for any period you specify, including partial periods, using the double-declining balance method or some other method you specify. VDB stands for variable declining balance."
+  },
+  "WEEKDAY": {
+    "params": [
+      "Date",
+      "ReturnType"
+    ],
+    "description": "Returns a number identifying the day of the week of a date. The number is in a range 1-7 or 0-6 according to the choice of the ReturnType parameter."
+  },
+  "WEEKNUM": {
+    "params": [
+      "Date",
+      "ReturnType"
+    ],
+    "description": "Returns the week number in the year."
+  },
+  "WINDOW": {
+    "params": [
+      "From",
+      "FromType",
+      "To",
+      "ToType",
+      "Relation",
+      "OrderBy",
+      "Blanks",
+      "PartitionBy",
+      "MatchBy",
+      "Reset"
+    ],
+    "description": "Retrieves a range of rows within the specified partition, sorted by the specified order or on the axis specified."
+  },
+  "XIRR": {
+    "params": [
+      "Table",
+      "Values",
+      "Dates",
+      "Guess",
+      "AlternateResult"
+    ],
+    "description": "Returns the internal rate of return for a schedule of cash flows that is not necessarily periodic."
+  },
+  "XNPV": {
+    "params": [
+      "Table",
+      "Values",
+      "Dates",
+      "Rate"
+    ],
+    "description": "Returns the net present value for a schedule of cash flows."
+  },
+  "YEAR": {
+    "params": [
+      "Date"
+    ],
+    "description": "Returns the year of a date as a four digit integer."
+  },
+  "YEARFRAC": {
+    "params": [
+      "StartDate",
+      "EndDate",
+      "Basis"
+    ],
+    "description": "Returns the year fraction representing the number of whole days between start_date and end_date."
+  },
+  "YIELD": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Rate",
+      "Pr",
+      "Redemption",
+      "Frequency",
+      "Basis"
+    ],
+    "description": "Returns the yield on a security that pays periodic interest. Use YIELD to calculate bond yield."
+  },
+  "YIELDDISC": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Pr",
+      "Redemption",
+      "Basis"
+    ],
+    "description": "Returns the annual yield for a discounted security."
+  },
+  "YIELDMAT": {
+    "params": [
+      "Settlement",
+      "Maturity",
+      "Issue",
+      "Rate",
+      "Pr",
+      "Basis"
+    ],
+    "description": "Returns the annual yield of a security that pays interest at maturity."
+  }
+}

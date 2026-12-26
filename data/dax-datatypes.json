@@ -1,0 +1,10 @@
+[
+  "BINARY",
+  "BOOLEAN",
+  "CURRENCY",
+  "DATETIME",
+  "DECIMAL",
+  "INTEGER",
+  "STRING",
+  "VARIANT"
+]
